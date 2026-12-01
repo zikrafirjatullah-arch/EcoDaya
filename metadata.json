@@ -1,0 +1,8 @@
+{
+  "name": "EcoDaya — Hemat Energi & Green Tech",
+  "description": "Kampanye edukasi hemat energi rumah tangga, panduan energi terbarukan, katalog produk efisiensi listrik, dan kalkulator simulasi penghematan daya & emisi karbon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
